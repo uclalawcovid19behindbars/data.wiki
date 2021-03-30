@@ -1,1 +1,1 @@
-UCLA Law COVID-19 Behind Bars Data Project | http://uclacovidbehindbars.org/ 
+[UCLA Law COVID-19 Behind Bars Data Project](http://uclacovidbehindbars.org/)
