@@ -1,6 +1,6 @@
 ## Known Issues 
 
-Early versions of the scraper used a specialized OCRing routine. The images are fairly consistent in size and quality however data should be checked for consistency against raw files. While the DOC posts institution wide data the AR department of health will sometimes report facility level data [here](https://www.healthy.arkansas.gov/programs-services/topics/covid-19-reports).
+Early versions of the scraper used a specialized OCRing routine. The images are fairly consistent in size and quality however data should be checked for consistency against raw files. While the DOC posts institution wide totals for case counts and no death data the AR department of health will sometimes report facility level data and deaths [here](https://www.healthy.arkansas.gov/programs-services/topics/covid-19-reports).
 
 ## Data Updates 
 
