@@ -1,5 +1,9 @@
 ## Known Issues
 
+CA has had more than 20 facilities have declining case counts which should not happen. Below are two examples of two of the larger drops in cases.
+
+![CA](https://i.imgur.com/GmvnEpf.png)
+
 ## Data Updates 
 
 #### January 2021 
