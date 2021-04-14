@@ -3,4 +3,6 @@ Facilities frequently report declining cumulative counts, particularly for the n
 
 ## Data Updates 
 #### February 2021
-We began scraping vaccination data from the BOP (`Residents.Completed` and `Staff.Completed`). We're currently reporting this in aggregate under the name `ALL BOP FACILITIES`.  
+We began scraping vaccination data from the BOP. We're currently reporting this in aggregate under the name `ALL BOP FACILITIES` in the following way: 
+* `Residents.Completed`: Full Inmate Inoculations Completed
+* `Staff.Completed`: Full Staff Inoculations Completed
