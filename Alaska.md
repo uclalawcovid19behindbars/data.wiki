@@ -1,3 +1,5 @@
+**Note:** Alaska operates under a unified system of jails and prisons – so both pre-trial detainees and sentenced prisoners are included in data under `state` jurisdiction. 
+
 ## Known Issues
 
 ## Data Updates 
