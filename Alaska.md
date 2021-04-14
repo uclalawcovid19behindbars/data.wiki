@@ -1,6 +1,7 @@
 ## Known Issues
 
 ## Data Updates 
+
 #### March 2021 
 We began scraping vaccine data for incarcerated people. The agency currently reports data on vaccinations for each facility, which we're categorizing in the following way: 
 * `Residents.Vadmin`: Vaccinations given
