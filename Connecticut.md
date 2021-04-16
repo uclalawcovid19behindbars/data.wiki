@@ -2,6 +2,8 @@
 
 ## Known Issues 
 
+The historical COVID data collected from April 2020 until November 2020 is not entirely reliable (e.g., cumulative counts falling). In particular, the data from May 2020 is low quality and should be analyzed with caution. 
+
 ## Data Updates 
 
 #### February 2021 
