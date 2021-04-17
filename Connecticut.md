@@ -8,5 +8,5 @@ The historical COVID data collected from April 2020 until November 2020 is not e
 
 #### February 2021 
 We began scraping systemwide vaccination data for incarcerated people and staff under the name `STATEWIDE`. We're treating the data reported as the number of individuals who have received at least one vaccine dose: 
-* `Residents.Initiated`: COVID-19 vaccinated inmates
-* `Staff.Initiated`: COVID-19 vaccinated staff 
+* `Residents.Initiated`: Number of COVID-19 vaccinated inmates
+* `Staff.Initiated`: Number of COVID-19 vaccinated staff 
