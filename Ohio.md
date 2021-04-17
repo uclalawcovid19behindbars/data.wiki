@@ -6,4 +6,4 @@ We've been reporting cumulative infections as the sum of (1) # of inmates curren
 
 ## Data Updates
 #### January 2021 
-We began receiving statewide vaccine totals from the Ohio DOC weekly via email. 
+We began receiving statewide vaccine totals from the Ohio DOC weekly via email for staff and incarcerated people. We have been reporting these numbers in the `Residents.Vadmin` and `Staff.Vadmin` variables.  
