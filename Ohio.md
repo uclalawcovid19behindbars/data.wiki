@@ -1,7 +1,9 @@
 ## Known Issues
 
-We've been reporting cumulative infections as the sum of (1) # of inmates currently positive for COVID-19, (2) # of confirmed COVID-19 related inmate deaths, and (3) # of current inmates who have recovered. However, facilities frequently report declining counts for the number of incarcerated people who have recovered – and subsequently, the number of cumulative infections. We suspect this is because Ohio is removing case counts after release or transfer.
+We've been reporting cumulative infections as the sum of (1) # of inmates currently positive for COVID-19, (2) # of confirmed COVID-19 related inmate deaths, and (3) # of current inmates who have recovered as reported by the Ohio DOC [here](https://coronavirus.ohio.gov/static/reports/DRCCOVID-19Information.pdf). However, facilities frequently report declining counts for the number of incarcerated people who have recovered – and subsequently, the number of cumulative infections. We suspect this is because Ohio is removing case counts after releases or transfers. 
 
-![OH](https://i.imgur.com/Siiz71l.png)
+[[https://i.imgur.com/XiLuTES.png|width=500px]] [[https://i.imgur.com/69t5hAg.png|width=500px]]
 
 ## Data Updates
+#### January 2021 
+We began receiving statewide vaccine totals from the Ohio DOC weekly via email. 
