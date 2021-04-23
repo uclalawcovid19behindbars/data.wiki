@@ -1,6 +1,11 @@
 ## Known Issues
 
-Data collected for Polk County Jail has significant drops in cumulative cases over time, suggesting that it is a measure of point prevalence based on the current population.
+Data collected for **Polk County Jail** has seen significant drops in cumulative cases among the incarcerated population over time, suggesting that it is a measure of point prevalence based on the current population in jail.
+
+Other facilities saw small drops in the number of cumulative cases on the following dates: 
+* Clarinda Correctional Facility: 10/23/20-10/24/20
+* Fort Dodge Correctional Facility: 7/21/20-7/25/20
+* Iowa Medical and Classification Center: 7/24/20-7/25/20
 
 ## Data Updates
 
