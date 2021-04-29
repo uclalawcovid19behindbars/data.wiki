@@ -7,6 +7,6 @@ The historical COVID data collected from April 2020 until November 2020 is not e
 ## Data Updates 
 
 #### February 2021 
-We began scraping systemwide vaccination data for incarcerated people and staff under the name `STATEWIDE`. After calling the CT DOC, we've confirmed that the data reported refer to the number individuals who have received at least one vaccine dose: 
+We began scraping systemwide vaccination data for incarcerated people and staff under the name `STATEWIDE`. Through calling the agency, we've confirmed that the data reported refer to the number individuals who have received at least one vaccine dose: 
 * `Residents.Initiated`: Number of COVID-19 vaccinated inmates
 * `Staff.Initiated`: Number of COVID-19 vaccinated staff 
