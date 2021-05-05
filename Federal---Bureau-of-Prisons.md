@@ -1,5 +1,7 @@
 ## Known Issues 
-Facilities frequently report declining cumulative counts, particularly for the number of cumulative infections and the number of incarcerated people who have been tested. The BOP says that this is because of releases (i.e. if an inmate is released who was previously listed as positive or recovered, that case will be removed). We continue to collect this data as directly reported by the agency – but these should be treated as a lower bound and are an undercount of the true number of people who have ever tested positive for COVID-19 in BOP custody. 
+Facilities frequently report declining cumulative counts, particularly for the number of cumulative infections and the number of incarcerated people who have been tested. The BOP says that this is because of releases (i.e. if an inmate is released who was previously listed as positive or recovered, that case will be removed). We continue to collect this data as directly reported by the agency – but these should be treated as a lower bound and are an undercount of the true number of people who have ever tested positive for COVID-19 in BOP custody. In March 2021, the number of people who had been infected who were released outpaced the number of new infections, so the aggregate total number of cumulative infections across the BOP system began declining. 
+
+[[https://i.imgur.com/ZYFBSNB.png|width=500px]] 
 
 ## Data Updates 
 #### February 2021
