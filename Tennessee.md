@@ -7,7 +7,7 @@ Cumulative counts of infections among the incarcerated population dropped in the
 * Mark Luttrell Transition Center: 5/19/20, -10 (removed from data)
 * Morgan County Correctional Complex: 9/16/20, -1
 * Northwest Correctional Complex: 5/21/20, -3
-* RIVERBEND Maximum Security Institution: 9/14/20, -1
+* Riverbend Maximum Security Institution: 9/14/20, -1
 * South Central Correctional Facility: 10/18/20, -1
 * Trousdale Turner Correctional Cetner: 7/21/20, -2
 * Turney Center Industrial Complex: 4/9/20 -1, 5/7/20 -38 (removed from data), 5/12/20 -3, 5/21/20 -1
