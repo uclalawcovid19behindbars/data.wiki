@@ -1,5 +1,7 @@
 ## Known Issues
 
+**Residents.Confirmed**
+
 Cumulative counts of infections among the incarcerated population dropped in the following facilities:
 * Bledsoe County Correctional Complex: 5/17/20, -1
 * Hardeman County Correctional Facility: 5/21/20, -1
@@ -14,5 +16,9 @@ Cumulative counts of infections among the incarcerated population dropped in the
 * West Tennessee State Penitentiary: 5/21/20, -1
 * Whiteville Correctional Facility: 8/11/20, -1
 * Womens Therapeutic Residential Center And Womens Therapeutic Residential Center: 5/12/20, -1
+
+**Residents.Tadmin**
+
+The number of reported tests administered to incarcerated individuals in state prisons dropped sizably after 12/21/2020. The number of cumulative tests administered was [reported as 36,953](http://104.131.72.50:3838/scraper_data/raw_files/2020-12-21_tennessee.pdf) on 12/21/20, and [fell to 35,273](http://104.131.72.50:3838/scraper_data/raw_files/2020-12-22_tennessee.pdf) on 12/22/2020.
 
 ## Data Updates 
